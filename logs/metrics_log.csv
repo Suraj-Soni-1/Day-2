@@ -1,3 +1,5 @@
 timestamp,run_name,accuracy,f1_macro,n_train,n_val
 2026-07-18T21:08:35,dummy_baseline_smoke_test,0.3478,0.172,104,23
 2026-07-18T21:15:08,dummy_baseline_smoke_test,0.3478,0.172,104,23
+2026-07-23T22:46:41,logreg_first_model,1.0,1.0,104,23
+2026-07-23T22:48:21,logreg_first_model,1.0,1.0,104,23
